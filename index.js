@@ -1,11 +1,14 @@
 const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
-
+const fs=require('fs')
 const app = express();
 const path=require('path')
 
-
+const uploadDir = '/tmp/public/files/images';
+if (!fs.existsSync(uploadDir)) {
+  fs.mkdirSync(uploadDir, { recursive: true });
+}
 app.use(cors());
 const webhookRoutes=require('./routes/webhook')
 app.use(webhookRoutes)
