@@ -67,7 +67,7 @@ const updateUser = async (req, res) => {
     }
 
     
-    const uploadDir = '/tmp/uploads';
+    const uploadDir = '/tmp/public/files/images';
     if (!fs.existsSync(uploadDir)) {
       fs.mkdirSync(uploadDir, { recursive: true });
     }
