@@ -10,4 +10,4 @@ const connectDB = async () => {
     }
 }
 
-module.exports = connectDBs
+module.exports = connectDB
